@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mini-Akinator</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div class="container">
+    <h1>Mini-Akinator 🧠</h1>
+    <p>Pense em um dos animais abaixo e não diga para o computador!</p>
+    
+    <ul id="animal-list">
+      <!-- Lista de animais será preenchida pelo JS -->
+    </ul>
+
+    <div id="question-box" class="hidden">
+      <p id="question-text"></p>
+      <button onclick="answerQuestion(true)">Sim</button>
+      <button onclick="answerQuestion(false)">Não</button>
+    </div>
+
+    <div id="result-box" class="hidden">
+      <p id="result-text"></p>
+      <button onclick="resetGame()">Recomeçar</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
